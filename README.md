@@ -18,9 +18,7 @@ exam-seat-planner/
 │   └── classroomController.js       # Business logic (validation + allocation)
 └── public/
     └── index.html                   # Single-page frontend (HTML + CSS + JS)
-```
 
----
 
 ## 🚀 Quick Start
 
