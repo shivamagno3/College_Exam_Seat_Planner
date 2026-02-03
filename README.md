@@ -3,6 +3,8 @@
 A full-stack web app that lets administrators add classrooms and
 intelligently allocate exam seats using a **greedy floor-first** strategy.
 
+
+
 ---
 
 ## 📁 Project Structure
