@@ -4,7 +4,8 @@
   "description": "College Exam Seat Planner – greedy-allocation backend + single-page frontend",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "build": "echo \"No build step required for this project\""
   },
   "dependencies": {
     "express": "^4.18.2"
